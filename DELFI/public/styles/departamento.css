@@ -1,0 +1,11 @@
+body {
+    padding: 20px;
+  }
+  .detalle-departamento img {
+    max-width: 100%;
+    height: auto;
+  }
+  .detalle-departamento {
+    max-width: 600px;
+    margin: 0 auto;
+  }

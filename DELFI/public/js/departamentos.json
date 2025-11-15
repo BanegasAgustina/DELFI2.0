@@ -1,0 +1,134 @@
+{
+  "departamentos": [
+    {
+      "id": 1,
+      "titulo": "Departamento en Venta   en Mar Del Plata, Costa Atlantica",
+      "direccion": "Diagonal Alberdi  al 2500",
+      "precio": "USD265.000HAP6814806+/- Favorito",
+      "ambientes": "4",
+      "metros": "130 m²",
+      "imagen": "https://static.tokkobroker.com/pictures/6814806_68754865852788506975421036678085221049288667227171585443030823222224700302098.jpg",
+      "detalle_url": "https://www.ledesmapropiedades.com/p/6814806-Departamento-en-Venta-en-Mar-Del-Plata-Diagonal-Alberdi--al-2500"
+    },
+    {
+      "id": 2,
+      "titulo": "Casa en Venta   en Punta Mogotes, Mar Del Plata",
+      "direccion": "Sicilia  al 1600",
+      "precio": "USD160.000HHO7042027+/- Favorito",
+      "ambientes": "3",
+      "metros": "90 m²",
+      "imagen": "https://static.tokkobroker.com/pictures/7042027_7681670577276808375993899727897742162437614239401409912838765046550877118097.jpg",
+      "detalle_url": "https://www.ledesmapropiedades.com/p/7042027-Casa-en-Venta-en-Punta-Mogotes-Sicilia--al-1600"
+    },
+    {
+      "id": 3,
+      "titulo": "Departamento en Venta   en Centro, Mar Del Plata",
+      "direccion": "Santiago del Estero al 2400",
+      "precio": "USD280.000HBU45927 AP6883364+/- Favorito",
+      "ambientes": "4",
+      "metros": "146 m²",
+      "imagen": "https://static.tokkobroker.com/pictures/6883364_89841857792092816062604176004688958369811692395124044005320799514444575886753.jpg",
+      "detalle_url": "https://www.ledesmapropiedades.com/p/6883364-Departamento-en-Venta-en-Centro-Santiago-del-Estero-al-2400"
+    },
+    {
+      "id": 4,
+      "titulo": "Departamento en Venta   en Chauvin, Mar Del Plata",
+      "direccion": "Rawson al 2500",
+      "precio": "USD320.000HBU59248 AP7008037+/- Favorito",
+      "ambientes": "4",
+      "metros": "140 m²",
+      "imagen": "https://static.tokkobroker.com/pictures/7008037_106101787889925429345676726764638456910547517405703036249650874537097380959205.jpg",
+      "detalle_url": "https://www.ledesmapropiedades.com/p/7008037-Departamento-en-Venta-en-Chauvin-Rawson-al-2500"
+    },
+    {
+      "id": 5,
+      "titulo": "Departamento en Venta   en Terminal Vieja, Mar Del Plata",
+      "direccion": "Gascón al 1500",
+      "precio": "USD280.000HAP6759788+/- Favorito",
+      "ambientes": "4",
+      "metros": "110 m²",
+      "imagen": "https://static.tokkobroker.com/pictures/6759788_44040331549843024339385741718176625507139817116666083332508067066925253543256.jpg",
+      "detalle_url": "https://www.ledesmapropiedades.com/p/6759788-Departamento-en-Venta-en-Terminal-Vieja-Gascón-al-1500"
+    },
+    {
+      "id": 6,
+      "titulo": "Departamento en Venta   en Centro, Mar Del Plata",
+      "direccion": "La Rioja al 1300",
+      "precio": "USD250.000HAP6937877+/- Favorito",
+      "ambientes": "4",
+      "metros": "155 m²",
+      "imagen": "https://static.tokkobroker.com/pictures/6937877_20606295601314813203076741641515036354237361617660906656146848700232514806318.jpg",
+      "detalle_url": "https://www.ledesmapropiedades.com/p/6937877-Departamento-en-Venta-en-Centro-La-Rioja-al-1300"
+    },
+    {
+      "id": 7,
+      "titulo": "Departamento en Venta   en Centro, Mar Del Plata",
+      "direccion": "Hipólito Yrigoyen al 1500",
+      "precio": "USD400.000HAP6905712+/- Favorito",
+      "ambientes": "4",
+      "metros": "239 m²",
+      "imagen": "https://static.tokkobroker.com/pictures/6905712_110161818642620132904095532327048671596436636613662544094022057423687975756390.jpg",
+      "detalle_url": "https://www.ledesmapropiedades.com/p/6905712-Departamento-en-Venta-en-Centro-Hipólito-Yrigoyen-al-1500"
+    },
+    {
+      "id": 8,
+      "titulo": "Departamento en Venta   en San Carlos, Mar Del Plata",
+      "direccion": "Av. Juan B. Justo al 2200",
+      "precio": "USD77.000HAP4846016+/- Favorito",
+      "ambientes": "4",
+      "metros": "70 m²",
+      "imagen": "https://static.tokkobroker.com/pictures/14382057831657562533761150374052674865294967777728702879679776896171924123143.jpg",
+      "detalle_url": "https://www.ledesmapropiedades.com/p/4846016-Departamento-en-Venta-en-San-Carlos-Av.-Juan-B.-Justo-al-2200"
+    },
+    {
+      "id": 9,
+      "titulo": "Departamento en Venta   en Playa Grande, Mar Del Plata",
+      "direccion": "Saavedra al 100",
+      "precio": "USD400.000HAP6698618+/- Favorito",
+      "ambientes": "4",
+      "metros": "149.80 m²",
+      "imagen": "https://static.tokkobroker.com/pictures/6698618_114811685863220615774241235587171304678090952237314459433924829715195156595775.jpg",
+      "detalle_url": "https://www.ledesmapropiedades.com/p/6698618-Departamento-en-Venta-en-Playa-Grande-Saavedra-al-100"
+    },
+    {
+      "id": 10,
+      "titulo": "Departamento en Venta   en Playa Grande, Mar Del Plata",
+      "direccion": "Alem  al 4600",
+      "precio": "USD380.000HAP5934002+/- Favorito",
+      "ambientes": "4",
+      "metros": "130 m²",
+      "imagen": "https://static.tokkobroker.com/pictures/85896052613624215708850025926415887839723514395255395448350726445930274337842.jpg",
+      "detalle_url": "https://www.ledesmapropiedades.com/p/5934002-Departamento-en-Venta-en-Playa-Grande--Alem--al-4600"
+    },
+    {
+      "id": 11,
+      "titulo": "Casa en Venta   en Rumenco, Mar Del Plata",
+      "direccion": "Rumencó Joven",
+      "precio": "USD380.000HHO6726781+/- Favorito",
+      "ambientes": "3",
+      "metros": "297 m²",
+      "imagen": "https://static.tokkobroker.com/pictures/6726781_103739598821216980936438927429719521385985668708985880658478997102260224510429.jpg",
+      "detalle_url": "https://www.ledesmapropiedades.com/p/6726781-Casa-en-Venta-en-Rumenco-Rumencó-Joven-"
+    },
+    {
+      "id": 12,
+      "titulo": "Departamento en Venta   en Guemes, Mar Del Plata",
+      "direccion": "Las Heras  al 3200",
+      "precio": "USD350.000HAP5656043+/- Favorito",
+      "ambientes": "4",
+      "metros": "125 m²",
+      "imagen": "https://static.tokkobroker.com/pictures/74495143356490225756772824430901843613622801197238559328923037230015005409070.jpg",
+      "detalle_url": "https://www.ledesmapropiedades.com/p/5656043-Departamento-en-Venta-en-Guemes-Las-Heras--al-3200"
+    },
+    {
+      "id": 13,
+      "titulo": "Departamento en Venta   en Plaza Mitre, Mar Del Plata",
+      "direccion": "AV COLON 2500",
+      "precio": "USD220.000HAP5110347+/- Favorito",
+      "ambientes": "4",
+      "metros": "118 m²",
+      "imagen": "https://static.tokkobroker.com/pictures/26795879122851227224990781563046893019444729001676876523097582243989329733443.jpg",
+      "detalle_url": "https://www.ledesmapropiedades.com/p/5110347-Departamento-en-Venta-en-Plaza-Mitre-AV-COLON-2500"
+    }
+  ]
+}

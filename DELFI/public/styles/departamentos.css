@@ -1,0 +1,272 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fa;
+  padding: 0;
+  color: #333;
+  margin: 0;
+}
+
+.encabezado {
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #d8d8d8;
+  color: #CFC9C8;
+  padding: 15px;
+  position: relative;
+}
+
+.logo img {
+  height: 60px;
+  width: 90px;
+  margin-left: 10px;
+  border-radius: 5px;
+}
+
+
+
+.wrapper {
+  position: fixed;
+  margin: 0;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.wrapper .icon {
+  position: relative;
+  background: #ffffff;
+  border-radius: 50%;
+  padding: 15px;
+  margin-left: 10px;
+  width: 30px;
+  height: 30px;
+  font-size: 18px;
+  align-items: center;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip {
+  position: absolute;
+  top: 0;
+  font-size: 15px;
+  background: #ffffff;
+  color: #ffffff;
+  padding: 5px 5px;
+  border-radius: 5px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip::before {
+  position: absolute;
+  content: "";
+  height: 8px;
+  width: 8px;
+  background: #ffffff;
+  bottom: -3px;
+  left: 50%;
+  transform: translate(-50%) rotate(45deg);
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .icon:hover .tooltip {
+  top: -45px;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.wrapper .icon:hover span,
+.wrapper .icon:hover .tooltip {
+  text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.1);
+}
+
+.facebook {
+  --color: #1877f2;
+}
+.twitter {
+  --color: #1da1f2;
+}
+.instagram {
+  --color: #e4405f;
+}
+.whatsapp {
+  --color: #27dc66;
+}
+
+.icon:hover,
+.icon:hover .tooltip,
+.icon:hover .tooltip::before {
+  background: var(--color);
+  color: white;
+}
+
+
+
+.navegacion ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.navegacion a {
+  text-decoration: none;
+  color: #565656;
+  font-weight: bold;
+  padding: 15px;
+  font-size: 20px;
+}
+
+.navegacion a:hover {
+  background-color: #9b9b9b81;
+  border-radius: 50px;
+  transition: background-color 1s;
+}
+
+.linea {
+  border: none;
+  height: 1px;
+  background-color: #333;
+  margin: 20px 0;
+}
+
+.container {
+  margin-right: 40%;
+  display: flex;
+  align-items: center;
+  width: 300px; 
+  background-color: #f1f1f1;
+  border-radius: 25px;
+  padding: 5px 10px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.container .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  color: #555;
+  font-size: 20px;
+}
+
+.container input {
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px;
+  font-size: 16px;
+  flex: 1;
+  border-radius: 25px;
+}
+
+
+
+
+.menu-toggle {
+  display: none;
+  font-size: 25px;
+  background: none;
+  border: none;
+  color: #CFC9C8;
+  cursor: pointer;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #565656;
+  margin-top: 20px;
+}
+
+.contenedor-principal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* FORMULARIO */
+.barra-filtro {
+  flex: 0 0 500px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  height: fit-content;
+}
+
+.barra-filtro label {
+  display: block;
+  margin-top: 10px;
+}
+
+.barra-filtro input,
+.barra-filtro select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.barra-filtro button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background-color: #CFC9C8;
+  color: #565656;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* RESULTADOS COMO COLUMNA */
+.resultados {
+  flex: 1;
+  background: white;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.lista-resultados {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tarjeta-departamento {
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: left;
+}
+.img-departamentos{
+  height: 500px;
+  width: 500px;
+}
+
+button:hover {
+  background-color: rgba(129, 116, 99, 0.596);
+  transition: 0.5s;
+}

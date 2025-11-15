@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <link rel="stylesheet" href="./styles/departamentos.css">
+  <link rel="icon" href="img/logo.png" type="image/x-icon" />
+  <title>Buscar Departamentos</title>
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="logo">
+    <a href="#"><img src="/img/logo.png" alt="Logo Edificios Delfi" /></a>
+  </div>
+  <nav class="navegacion">
+    <ul class="wrapper">
+      <li class="icon facebook">
+        <span class="tooltip">Facebook</span>
+        <span><i class="fab fa-facebook-f"></i></span>
+      </li>
+      <li class="icon twitter">
+        <span class="tooltip">Twitter</span>
+        <span><i class="fab fa-twitter"></i></span>
+      </li>
+      <li class="icon instagram">
+        <span class="tooltip">Instagram</span>
+        <span><i class="fab fa-instagram"></i></span>
+      </li>
+      <li class="icon whatsapp">
+        <span class="tooltip">WhatsApp</span>
+        <span><i class="fab fa-whatsapp"></i></span>
+      </li>
+    </ul>
+
+    <ul>
+      <li><a href="/public/contacto.html">Contacto</a></li>
+    </ul>
+    <hr class="linea">
+
+  </nav>
+  <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+</header>
+
+<h1>Te ayudamos a encontrar tu departamento ideal</h1>
+
+<div class="contenedor-principal">
+  <main class="resultados">
+    <div id="resultados" class="lista-resultados"></div>
+  </main>
+
+  <aside class="barra-filtro">
+    <h2>¿Qué estás buscando?</h2>
+    <label>¿Cuántas personas vivirían? <input id="personas" type="number" /></label>
+    <label>¿Cuál es tu presupuesto máximo? <input id="presupuesto" type="number" /></label>
+    <label>¿Preferís que tenga balcón? 
+      <select id="balcon">
+        <option value="">No importa</option>
+        <option value="Sí">Sí</option>
+        <option value="No">No</option>
+      </select>
+    </label>
+    <label>¿Queres que se nuevo?
+      <select id="nuevo">
+        <option value="">No importa</option>
+        <option value="Sí">Sí</option>
+      </select>
+    </label>
+    <label>¿Acepta mascotas? 
+      <select id="mascotas">
+        <option value="">No importa</option>
+        <option value="Sí">Sí</option>
+        <option value="No">No</option>
+      </select>
+    </label>
+    <label>¿Quiere cochera?
+      <select id="cochera">
+        <option value="">No importa</option>
+        <option value="Sí">Sí</option>
+        <option value="No">No</option>
+      </select>
+    </label>
+    <label>¿Quiere ascensor?
+      <select id="ascensor">
+        <option value="">No importa</option>
+        <option value="Sí">Sí</option>
+        <option value="No">No</option>
+      </select>
+    </label>
+    <button id="buscar">Buscar</button>
+  </aside>
+</div>
+<script src="js/script.js"></script>
+<script src="./js/visualizador.js" defer></script>
+</body>
+</html>

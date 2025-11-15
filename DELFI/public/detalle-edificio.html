@@ -1,0 +1,206 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Detalles del Edificio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="img/logo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="/styles/detalle.css" />
+    <link rel="icon" href="img/logo.png" type="image/x-icon" />
+<header class="encabezado">
+    <div class="logo">
+      <a href="index.html"><img src="img/logo.png" alt="Logo de Edificios DELFI" /></a>
+    </div>
+    <nav class="navegacion">
+      <ul>
+        <li><a href="/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+  </header>
+
+  <div class="container">
+    <h1 id="titulo">Cargando...</h1>
+    <div class="contenedor">
+    <img id="imagen" class="principal-img" src="" alt="Imagen del edificio">
+    
+    <div class="descripcion">
+      <p class="precio" id="precio"></p>
+      <h2>Descripción del Inmueble</h2>
+
+      <div class="detalles" id="detalles">
+          <h1>Detalles</h1>
+          <hr class="linea">
+
+      <!-- Aquí se cargan detalles extra -->
+    </div>
+
+      <p id="descripcion">Espere mientras se carga la información...</p>
+    
+    </div>
+    </div>
+<div class="otros-detalles">
+    <div class="Ambientes">
+      <h1>Ambientes </h1>
+      <hr class="linea">
+
+      <p> "✔ Balcón",</p>
+      <p> "✔ Living Comedor",</p>  
+      <p> "✔ Comedor",</p>
+      <p> "✔ Suite",</p>  
+      <p> "✔ Terraza",</p>
+    </div>
+
+    <div class="Servicios">
+      <h1>Servicios</h1>
+      <hr class="linea">
+
+      <p> "✔ Agua Corriente",</p>
+      <p> "✔ Electricidad",</p>  
+      <p> "✔ Cloaca",</p>
+      <p> "✔ Pavimento",</p>  
+      <p> "✔ Gas Natural",</p>
+    </div>
+
+    <div class="medidas">
+      <h1>Medidas </h1>
+      <hr class="linea">
+
+      <p> "✔ Superficie: 60 m²",</p>
+      <p> "✔ Superficie cubierta: 60 m²",</p>  
+      <p> "✔ Superficie total: 60 m²",</p>
+    </div>
+
+    <div class="medidas">
+      <h1>información </h1>
+      <hr class="linea">
+
+      <p> "✔ Ambientes: 3",</p>
+      <p> "✔ Baños: 2",</p>  
+      <p> "✔ Orientación: Noroeste",</p>
+      <p> "✔ Dormitorios: 2",</p>
+      <p> "✔ Condiciones: Excelente",</p>  
+      <p> "✔ Disposisición: Frente",</p>
+    </div>
+</div>
+
+  
+  <div class="otros-detalles">
+    
+  </div>
+
+
+
+   <div class="mapa" id="mapa">
+      <!-- Aquí se incrustará el mapa si existe -->
+    </div>
+
+    <a class="volver" href="index.html">← Volver al inicio</a>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("id");
+
+    const edificios = {
+      1: {
+        titulo: "Edificio Delfi XV",
+        imagen: "img/edificio1.jpg",
+        descripcion: "Moderno edificio con balcones amplios, excelente ubicación y vista abierta.",
+        precio: "U$S 460.000",
+        detalles: [
+          "✔ Superficie: 60 m²",
+          "✔ Dirección: Av. Libertad 3050",
+          "✔ Zona: La Perla",
+          "✔ Antigüedad: 1 año",
+          "✔ Forma de Pago: Contado",
+          "✔ Pisos: 10",
+          "✔ Amenities: SUM, gimnasio, pileta climatizada"
+        ],
+        mapa: `<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3332.510998577457!2d-57.5420!3d-38.005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9584ddcabc!2sLa%20Perla%2C%20Mar%20del%20Plata!5e0!3m2!1ses!2sar!4v1680000000000" loading="lazy"></iframe>`
+      },
+     2:{imagen: "img/edificio2.jpg",
+        descripcion: "Moderno edificio con balcones amplios, excelente ubicación y vista abierta.",
+        precio: "U$S 460.000",
+        detalles: [
+          "✔ Superficie: 60 m²",
+          "✔ Dirección: Av. Libertad 3050",
+          "✔ Zona: La Perla",
+          "✔ Antigüedad: 1 año",
+          "✔ Forma de Pago: Contado",
+          "✔ Pisos: 10",
+          "✔ Amenities: SUM, gimnasio, pileta climatizada"
+        ],
+        mapa: `<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3332.510998577457!2d-57.5420!3d-38.005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9584ddcabc!2sLa%20Perla%2C%20Mar%20del%20Plata!5e0!3m2!1ses!2sar!4v1680000000000" loading="lazy"></iframe>`
+    },
+     3: {
+        titulo: "Edificio Delfi XV",
+        imagen: "img/edificio3.jpg",
+        descripcion: "Moderno edificio con balcones amplios, excelente ubicación y vista abierta.",
+        precio: "U$S 460.000",
+        detalles: [
+          "✔ Superficie: 60 m²",
+          "✔ Dirección: Av. Libertad 3050",
+          "✔ Zona: La Perla",
+          "✔ Antigüedad: 1 año",
+          "✔ Forma de Pago: Contado",
+          "✔ Pisos: 10",
+          "✔ Amenities: SUM, gimnasio, pileta climatizada"
+        ],
+        mapa: `<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3332.510998577457!2d-57.5420!3d-38.005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9584ddcabc!2sLa%20Perla%2C%20Mar%20del%20Plata!5e0!3m2!1ses!2sar!4v1680000000000" loading="lazy"></iframe>`
+      },
+     4:{imagen: "img/edificio4.jpg",
+        descripcion: "Moderno edificio con balcones amplios, excelente ubicación y vista abierta.",
+        precio: "U$S 460.000",
+        detalles: [
+          "✔ Superficie: 60 m²",
+          "✔ Dirección: Av. Libertad 3050",
+          "✔ Zona: La Perla",
+          "✔ Antigüedad: 1 año",
+          "✔ Forma de Pago: Contado",
+          "✔ Pisos: 10",
+          "✔ Amenities: SUM, gimnasio, pileta climatizada"
+        ],
+        mapa: `<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3332.510998577457!2d-57.5420!3d-38.005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9584ddcabc!2sLa%20Perla%2C%20Mar%20del%20Plata!5e0!3m2!1ses!2sar!4v1680000000000" loading="lazy"></iframe>`
+    },
+    5:{imagen: "img/edificio5.jpg",
+        descripcion: "Moderno edificio con balcones amplios, excelente ubicación y vista abierta.",
+        precio: "U$S 460.000",
+        detalles: [
+          "✔ Superficie: 60 m²",
+          "✔ Dirección: Av. Libertad 3050",
+          "✔ Zona: La Perla",
+          "✔ Antigüedad: 1 año",
+          "✔ Forma de Pago: Contado",
+          "✔ Pisos: 10",
+          "✔ Amenities: SUM, gimnasio, pileta climatizada"
+        ],
+        mapa: `<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3332.510998577457!2d-57.5420!3d-38.005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9584ddcabc!2sLa%20Perla%2C%20Mar%20del%20Plata!5e0!3m2!1ses!2sar!4v1680000000000" loading="lazy"></iframe>`
+    }
+    };
+
+    const edificio = edificios[id];
+
+    if (edificio) {
+      document.getElementById("titulo").textContent = edificio.titulo;
+      document.getElementById("imagen").src = edificio.imagen;
+      document.getElementById("descripcion").textContent = edificio.descripcion;
+      document.getElementById("precio").textContent = edificio.precio;
+
+      const detallesDiv = document.getElementById("detalles");
+      edificio.detalles.forEach(detalle => {
+        const p = document.createElement("p");
+        p.textContent = detalle;
+        detallesDiv.appendChild(p);
+      });
+
+      if (edificio.mapa) {
+        document.getElementById("mapa").innerHTML = edificio.mapa;
+      }
+
+    } else {
+      document.getElementById("titulo").textContent = "Edificio no encontrado";
+      document.getElementById("descripcion").textContent = "Verificá el ID del edificio.";
+    }
+  </script>
